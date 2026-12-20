@@ -1,0 +1,392 @@
+Date,Day,Product,Category,Qty,Unit_Price
+2026-11-02,Mon,latte,Coffee,33,5.50
+2026-11-02,Mon,Flat White,Coffee,26,5.00
+2026-11-02,Mon,Cappuccino,Coffee,19,5.50
+2026-11-02,Mon,Long Black,Coffee,15,4.50
+2026-11-02,Mon,Iced Latte,Coffee,8,6.50
+2026-11-02,Mon,Chai Latte,Other Drinks,7,5.50
+2026-11-02,Mon,Hot Chocolate,Other Drinks,3,5.00
+2026-11-02,Mon,Banana Bread,Food,10,5.50
+2026-11-02,Mon,Muffin,Food,8,4.50
+2026-11-02,Mon,Croissant,Food,10,5.00
+2026-11-02,Mon,Ham and Cheese Toastie,Food,9,9.50
+2026-11-02,Mon,Avocado Toast,Food,6,16.00
+2026-11-02,Mon,Big Breakfast,Food,3,22.00
+2026-11-03,Tue,Latte,Coffee,17,5.50
+2026-11-03,Tue,Flat White,Coffee,12,5.00
+2026-11-03,Tue,Cappuccino,Coffee,14,5.50
+2026-11-03,Tue,Long Black,Coffee,12,4.50
+2026-11-03,Tue,Iced Latte,Coffee,5,6.50
+2026-11-03,Tue,Matcha Latte,Other Drinks,1,6.50
+2026-11-03,Tue,Chai Latte,Other Drinks,5,5.50
+2026-11-03,Tue,Hot Chocolate,Other Drinks,1,5.00
+2026-11-03,Tue,Banana Bread,Food,6,5.50
+2026-11-03,Tue,Muffin,Food,6,4.50
+2026-11-03,Tue,Croissant,Food,9,5.00
+2026-11-03,Tue,Ham and Cheese Toastie,Food,4,9.50
+2026-11-03,Tue,Avocado Toast,Food,4,16.00
+2026-11-03,Tue,Big Breakfast,Food,2,22.00
+2026-11-04,Wed,Latte,Coffee,38,5.50
+2026-11-04,Wed,Flat White,Coffee,19,5.00
+2026-11-04,Wed,Cappuccino,Coffee,21,5.50
+2026-11-04,Wed,Long Black,Coffee,8,4.50
+2026-11-04,Wed,Iced Latte,Coffee,3,6.50
+2026-11-04,Wed,Matcha Latte,Other Drinks,1,6.50
+2026-11-04,Wed,Chai Latte,Other Drinks,5,5.50
+2026-11-04,Wed,Hot Chocolate,Other Drinks,4,5.00
+2026-11-04,Wed,Banana Bread,Food,12,5.50
+2026-11-04,Wed,Muffin,Food,5,4.50
+2026-11-04,Wed,Croissant,Food,11,5.00
+2026-11-04,Wed,Ham and Cheese Toastie,Food,5,9.50
+2026-11-04,Wed,Avocado Toast,Food,5,16.00
+2026-11-04,Wed,Big Breakfast,Food,2,22.00
+2026-11-05,Thu,Latte,Coffee,35,5.50
+2026-11-05,Thu,Flat White,Coffee,32,5.00
+2026-11-05,Thu,Cappuccino,Coffee,23,5.50
+2026-11-05,Thu,Long Black,Coffee,14,4.50
+2026-11-05,Thu,Iced Latte,Coffee,9,6.50
+2026-11-05,Thu,Matcha Latte,Other Drinks,2,6.50
+2026-11-05,Thu,Chai Latte,Other Drinks,5,5.50
+2026-11-05,Thu,Hot Chocolate,Other Drinks,3,5.00
+2026-11-05,Thu,Banana Bread,Food,10,5.50
+2026-11-05,Thu,Muffin,Food,9,4.50
+2026-11-05,Thu,Croissant,Food,9,5.00
+2026-11-05,Thu,Ham and Cheese Toastie,Food,11,9.50
+2026-11-05,Thu,Avocado Toast,Food,4,16.00
+2026-11-05,Thu,Big Breakfast,Food,2,22.00
+2026-11-06,Fri,Latte,Coffee,48,5.50
+2026-11-06,Fri,Flat White,Coffee,42,5.00
+2026-11-06,Fri,Cappuccino,Coffee,26,5.50
+2026-11-06,Fri,Long Black,Coffee,18,4.50
+2026-11-06,Fri,Iced Latte,Coffee,12,6.50
+2026-11-06,Fri,Matcha Latte,Other Drinks,2,6.50
+2026-11-06,Fri,Chai Latte,Other Drinks,6,5.50
+2026-11-06,Fri,Hot Chocolate,Other Drinks,4,5.00
+2026-11-06,Fri,Banana Bread,Food,15,5.50
+2026-11-06,Fri,Muffin,Food,7,4.50
+2026-11-06,Fri,Croissant,Food,12,5.00
+2026-11-06,Fri,Ham and Cheese Toastie,Food,9,9.50
+2026-11-06,Fri,Avocado Toast,Food,6,16.00
+2026-11-06,Fri,Big Breakfast,Food,4,22.00
+2026-11-07,Sat,Latte,Coffee,60,5.50
+2026-11-07,Sat,Flat White,Coffee,57,5.00
+2026-11-07,Sat,Cappuccino,Coffee,35,5.50
+2026-11-07,Sat,Long Black,Coffee,19,4.50
+2026-11-07,Sat,Iced Latte,Coffee,12,6.50
+2026-11-07,Sat,Matcha Latte,Other Drinks,2,6.50
+2026-11-07,Sat,Chai Latte,Other Drinks,11,5.50
+2026-11-07,Sat,Hot Chocolate,Other Drinks,5,5.00
+2026-11-07,Sat,Banana Bread,Food,17,5.50
+2026-11-07,Saturday,Muffin,Food,14,4.50
+2026-11-07,Sat,Croissant,Food,14,5.00
+2026-11-07,Sat,Ham and Cheese Toastie,Food,11,9.50
+2026-11-07,Sat,Avocado Toast,Food,6,16.00
+2026-11-07,Sat,Big Breakfast,Food,3,22.00
+2026-11-08,Sun,Latte,Coffee,43,5.50
+2026-11-08,Sun,Flat White,Coffee,40,5.00
+2026-11-08,Sun,Cappuccino,Coffee,33,5.50
+2026-11-08,Sun,Long Black,Coffee,17,4.50
+2026-11-08,Sun,Iced Latte,Coffee,12,6.50
+2026-11-08,Sun,Matcha Latte,Other Drinks,3,6.50
+2026-11-08,Sun,Chai Latte,Other Drinks,10,5.50
+2026-11-08,Sun,Hot Chocolate,Other Drinks,6,5.00
+2026-11-08,Sun,Banana Bread,Food,16,5.50
+2026-11-08,Sun,Muffin,Food,9,4.50
+2026-11-08,Sun,Croissant,Food,16,5.00
+2026-11-08,Sun,Ham and Cheese Toastie,Food,11,9.50
+2026-11-08,Sun,Avocado Toast,Food,9,16.00
+2026-11-08,Sun,Big Breakfast,Food,4,22.00
+2026-11-09,Mon,Latte,Coffee,49,5.50
+2026-11-09,Mon,Flat White,Coffee,25,5.00
+2026-11-09,Mon,Cappuccino,Coffee,27,5.50
+2026-11-09,Mon,Long Black,Coffee,13,4.50
+2026-11-09,Mon,Iced Latte,Coffee,7,6.50
+2026-11-09,Mon,Matcha Latte,Other Drinks,1,6.50
+2026-11-09,Mon,Chai Latte,Other Drinks,6,5.50
+2026-11-09,Mon,Hot Chocolate,Other Drinks,5,5.00
+2026-11-09,Mon,Banana Bread,Food,13,5.50
+2026-11-09,Mon,Muffin,Food,9,4.50
+2026-11-09,Mon,Croissant,Food,5,5.00
+2026-11-09,Mon,Ham and Cheese Toastie,Food,8,9.50
+2026-11-09,Mon,Avocado Toast,Food,6,55.00
+2026-11-09,Mon,Big Breakfast,Food,2,22.00
+2026-11-10,Tue,Latte,Coffee,18,5.50
+2026-11-10,Tue,Flat White,Coffee,18,5.00
+2026-11-10,Tue,Cappuccino,Coffee,21,5.50
+2026-11-10,Tue,Long Black,Coffee,5,4.50
+2026-11-10,Tue,Iced Latte,Coffee,5,6.50
+2026-11-10,Tue,Matcha Latte,Other Drinks,3,6.50
+2026-11-10,Tue,Chai Latte,Other Drinks,4,5.50
+2026-11-10,Tue,Hot Chocolate,Other Drinks,2,5.00
+2026-11-10,Tue,Banana Bread,Food,7,5.50
+2026-11-10,Tue,Muffin,Food,3,4.50
+2026-11-10,Tue,Croissant,Food,7,5.00
+2026-11-10,Tue,Ham and Cheese Toastie,Food,3,9.50
+2026-11-10,Tue,Avocado Toast,Food,5,16.00
+2026-11-10,Tue,Big Breakfast,Food,2,22.00
+2026-11-11,Wed,Latte,Coffee,50,5.50
+2026-11-11,Wed,Flat White,Coffee,27,5.00
+2026-11-11,Wed,Cappuccino,Coffee,25,5.50
+2026-11-11,Wed,Long Black,Coffee,8,4.50
+2026-11-11,Wed,Iced Latte,Coffee,7,6.50
+2026-11-11,Wed,Matcha Latte,Other Drinks,2,6.50
+2026-11-11,Wednesday,Chai Latte,Other Drinks,8,5.50
+2026-11-11,Wed,Hot Chocolate,Other Drinks,2,5.00
+2026-11-11,Wed,Banana Bread,Food,13,5.50
+2026-11-11,Wed,Muffin,Food,9,4.50
+2026-11-11,Wed,Croissant,Food,13,5.00
+2026-11-11,Wed,Ham and Cheese Toastie,Food,8,9.50
+2026-11-11,Wed,Avocado Toast,Food,5,16.00
+2026-11-11,Wed,Big Breakfast,Food,2,22.00
+2026-11-12,Thu,Latte,Coffee,25,5.50
+2026-11-12,Thu,Flat White,Coffee,28,5.00
+2026-11-12,Thu,Cappuccino,Coffee,19,5.50
+2026-11-12,Thu,Long Black,Coffee,18,4.50
+2026-11-12,Thu,Iced Latte,Coffee,7,6.50
+2026-11-12,Thu,Matcha Latte,Other Drinks,2,6.50
+2026-11-12,Thu,Chai Latte,Other Drinks,4,5.50
+2026-11-12,Thu,Hot Chocolate,Other Drinks,3,5.00
+2026-11-12,Thu,Banana Bread,Food,11,5.50
+2026-11-12,Thu,Muffin,Food,10,4.50
+2026-11-12,Thu,Croissant,Food,13,5.00
+2026-11-12,Thu,Ham and Cheese Toastie,Food,7,9.50
+2026-11-12,Thu,Avocado Toast,Food,4,16.00
+2026-11-12,Thu,Big Breakfast,Food,3,22.00
+2026-11-13,Fri,Latte,Coffee,46,5.50
+2026-11-13,Fri,Flat white,Coffee,36,5.00
+2026-11-13,Fri,Cappucino,Coffee,21,5.50
+2026-11-13,Fri,Long Black,Coffee,19,4.50
+2026-11-13,Fri,Iced Latte,Coffee,10,6.50
+2026-11-13,Fri,Matcha Latte,Other Drinks,3,6.50
+2026-11-13,Fri,Chai Latte,Other Drinks,9,5.50
+2026-11-13,Fri,Hot Chocolate,Other Drinks,5,5.00
+2026-11-13,Fri,Banana bread,Food,14,5.50
+2026-11-13,Fri,Muffin,Food,14,4.50
+2026-11-13,Fri,Croissant,Food,13,5.00
+2026-11-13,Fri,Ham and Cheese Toastie,Food,,9.50
+2026-11-13,Fri,Avocado Toast,Food,7,16.00
+2026-11-13,Fri,Big Breakfast,Food,5,22.00
+2026-11-14,Sat,Latte,Coffee,56,5.50
+2026-11-14,Sat,Flat White,Coffee,47,5.00
+2026-11-14,Sat,Cappuccino,Coffee,37,5.50
+2026-11-14,Sat,Long Black,Coffee,19,4.50
+2026-11-14,Sat,Iced Latte,Coffee,10,6.50
+2026-11-14,Sat,Iced Latte,Coffee,10,6.50
+2026-11-14,Sat,Matcha Latte,Other Drinks,3,6.50
+2026-11-14,Sat,Chai Latte,Other Drinks,10,5.50
+2026-11-14,Sat,Hot Chocolate,Other Drinks,5,5.00
+2026-11-14,Sat,Banana Bread,Food,19,5.50
+2026-11-14,Sat,Muffin,Food,14,4.50
+2026-11-14,Sat,Croissant,Food,14,5.00
+2026-11-14,Sat,Ham and Cheese Toastie,Food,12,9.50
+2026-11-14,Sat,Avocado Toast,Food,8,16.00
+2026-11-14,Sat,Big Breakfast,Food,3,22.00
+2026-11-15,Sun,Latte,Coffee,51,5.50
+2026-11-15,Sun,Flat White,Coffee,37,5.00
+2026-11-15,Sun,Cappuccino,Coffee,24,5.50
+2026-11-15,Sun,Long Black,Coffee,19,4.50
+2026-11-15,Sun,Iced Latte,Coffee,12,6.50
+2026-11-15,Sun,Matcha Latte,Other Drinks,2,6.50
+2026-11-15,Sun,Chai Latte,Other Drinks,9,5.50
+2026-11-15,Sun,Hot Chocolate,Other Drinks,6,5.00
+2026-11-15,Sun,Banana Bread,Food,13,5.50
+2026-11-15,Sun,Muffin,Food,12,4.50
+2026-11-15,Sun,Croissant,Food,14,5.00
+2026-11-15,Sun,Ham and Cheese Toastie,Food,14,9.50
+2026-11-15,Sun,Avocado Toast,Food,5,16.00
+2026-11-15,Sun,Big Breakfast,Food,4,22.00
+2026-11-16,Mon,Latte,Coffee,32,5.50
+2026-11-16,Mon,Flat White,Coffee,26,5.00
+2026-11-16,Mon,Cappuccino,Coffee,28,5.50
+2026-11-16,Mon,Long Black,Coffee,13,4.50
+2026-11-16,Mon,Iced Latte,Coffee,12,6.50
+2026-11-16,Mon,Matcha Latte,Other Drinks,1,6.50
+2026-11-16,Mon,Chai Latte,Other Drinks,7,5.50
+2026-11-16,Mon,Hot Chocolate,Other Drinks,3,5.00
+2026-11-16,Mon,Banana Bread,Food,9,5.50
+2026-11-16,Mon,Muffin,Food,8,4.50
+2026-11-16,Mon,Croissant,Food,9,5.00
+2026-11-16,Mon,Ham and Cheese Toastie,Food,8,9.50
+2026-11-16,Mon,Avocado Toast,Food,3,16.00
+2026-11-16,Mon,Big Breakfast,Food,5,22.00
+2026-11-17,Tue,Latte,Coffee,22,5.50
+2026-11-17,Tue,Flat White,Coffee,28,5.00
+2026-11-17,Tue,Cappuccino,Coffee,9,5.50
+2026-11-17,Tue,Long Black,Coffee,9,4.50
+2026-11-17,Tue,Iced Latte,Coffee,11,6.50
+2026-11-17,Tue,Chai Latte,Other Drinks,2,5.50
+2026-11-17,Tue,Hot Chocolate,Other Drinks,2,5.00
+2026-11-17,Tue,Banana Bread,Food,8,5.50
+2026-11-17,Tue,Muffin,Food,7,4.50
+2026-11-17,Tue,Croissant,Food,9,5.00
+2026-11-17,Tue,Ham and Cheese Toastie,Food,4,9.50
+2026-11-17,Tue,Avocado Toast,Food,2,16.00
+2026-11-17,Tue,Big Breakfast,Food,1,22.00
+2026-11-18,Wed,Latte,Coffee,42,5.50
+2026-11-18,Wed,Flat White,Coffee,28,5.00
+2026-11-18,Wed,Cappuccino,Coffee,10,5.50
+2026-11-18,Wed,Long Black,Coffee,12,4.50
+2026-11-18,Wed,Iced Latte,Coffee,-3,6.50
+2026-11-18,Wed,Matcha Latte,Other Drinks,4,6.50
+2026-11-18,Wed,Chai Latte,Other Drinks,7,5.50
+2026-11-18,Wed,Hot Chocolate,Other Drinks,4,5.00
+2026-11-18,Wed,Banana Bread,Food,7,5.50
+2026-11-18,Wed,Muffin,Food,6,4.50
+2026-11-18,Wed,Croissant,Food,9,5.00
+2026-11-18,Wed,Ham and Cheese Toastie,Food,8,9.50
+2026-11-18,Wed,Avocado Toast,Food,6,16.00
+2026-11-18,Wednesday,Big Breakfast,Food,2,22.00
+2026-11-19,Thu,Latte,Coffee,25,5.50
+2026-11-19,Thu,Flat White,Coffee,22,5.00
+2026-11-19,Thu,Cappuccino,Coffee,,5.50
+2026-11-19,Thu,Long Black,Coffee,14,4.50
+2026-11-19,Thu,Iced Latte,Coffee,4,6.50
+2026-11-19,Thu,Matcha Latte,Other Drinks,1,6.50
+2026-11-19,Thu,Chai Latte,coffee,7,5.50
+2026-11-19,Thu,Hot Chocolate,Other Drinks,5,5.00
+2026-11-19,Thu,Banana Bread,Food,11,5.50
+2026-11-19,Thu,Muffin,Food,10,4.50
+2026-11-19,Thu,Croissant,Food,9,5.00
+2026-11-19,Thu,Ham and Cheese Toastie,Food,6,9.50
+2026-11-19,Thu,Avocado Toast,Food,5,16.00
+2026-11-19,Thu,Big Breakfast,Food,4,22.00
+2026-11-20,Fri,Latte,Coffee,49,5.50
+2026-11-20,Fri,Flat White,Coffee,36,5.00
+2026-11-20,Fri,Cappuccino,Coffee,39,5.50
+2026-11-20,Fri,Long Black,Coffee,15,4.50
+2026-11-20,Fri,Iced Latte,Coffee,11,6.50
+2026-11-20,Fri,Matcha Latte,Other Drinks,3,6.50
+2026-11-20,Fri,Chai Latte,Other Drinks,7,5.50
+2026-11-20,Fri,Hot Chocolate,Other Drinks,7,5.00
+2026-11-20,Fri,Banana Bread,Food,17,5.50
+2026-11-20,Fri,Muffin,Food,7,4.50
+2026-11-20,Fri,Croissant,Food,11,5.00
+2026-11-20,Fri,Ham and Cheese Toastie,Food,9,
+2026-11-20,Fri,Avocado Toast,Food,8,16.00
+2026-11-20,Fri,Big Breakfast,Food,2,22.00
+2026-11-21,Sat,Latte,Coffee,38,5.50
+2026-11-21,Sat,Flat White,Coffee,32,5.00
+2026-11-21,Sat,Cappuccino,Coffee,32,5.50
+2026-11-21,Sat,Long Black,Coffee,20,4.50
+2026-11-21,Saturday,Iced Latte,Coffee,14,6.50
+2026-11-21,Sat,Matcha Latte,Other Drinks,2,6.50
+2026-11-21,Sat,Chai Latte,Other Drinks,8,5.50
+2026-11-21,Sat,Hot Chocolate,Other Drinks,4,5.00
+2026-11-21,Sat,Banana Bread,Food,18,5.50
+2026-11-21,Sat,Muffin,Food,14,4.50
+2026-11-21,Sat,Croissant,Food,18,5.00
+2026-11-21,Sat,Ham and Cheese Toastie,Food,13,9.50
+2026-11-21,Sat,Avocado Toast,Food,8,16.00
+2026-11-21,Sat,Big Breakfast,Food,6,22.00
+2026-11-22,Sun,Latte,Coffee,46,5.50
+2026-11-22,Sun,Flat White,Coffee,34,5.00
+2026-11-22,Sun,Cappuccino,Coffee,25,5.50
+2026-11-22,Sun,Long Black,Coffee,16,4.50
+2026-11-22,Sun,Iced Latte,Coffee,7,6.50
+2026-11-22,Sun,Matcha Latte,Other Drinks,3,6.50
+2026-11-22,Sun,Chai Latte,Other Drinks,9,5.50
+2026-11-22,Sun,Hot Chocolate,Other Drinks,5,5.00
+2026-11-22,Sun,Banana Bread,Food,13,5.50
+2026-11-22,Sun, Muffin,Food,12,4.50
+2026-11-22,Sun,Croissant,Food,18,5.00
+2026-11-22,Sun,Ham and Cheese Toastie,Food,10,9.50
+2026-11-22,Sun,Avocado Toast,Food,7,16.00
+2026-11-22,Sun,Big Breakfast,Food,3,22.00
+2026-11-23,Mon,Latte,Coffee,34,5.50
+2026-11-23,Mon,Flat White,Coffee,19,5.00
+2026-11-23,Mon,Cappuccino,Coffee,19,5.50
+2026-11-23,Mon,Long Black,Coffee,13,4.50
+2026-11-23,Mon,Iced Latte,Coffee,11,6.50
+2026-11-23,Mon,Matcha Latte,Other Drinks,3,6.50
+2026-11-23,Mon,Chai Latte,Other Drinks,8,5.50
+2026-11-23,Mon,Hot Chocolate,Other Drinks,3,5.00
+2026-11-23,Mon,Banana Bread,Food,12,5.50
+2026-11-23,Mon,Muffin,Food,6,4.50
+2026-11-23,Mon,Croissant,Food,11,5.00
+2026-11-23,Mon,Ham and Cheese Toastie,Food,8,9.50
+2026-11-23,Mon,Avocado Toast,Food,4,16.00
+2026-11-23,Mon,Big Breakfast,Food,5,22.00
+2026-11-24,Tue,Latte,Coffee,27,5.50
+2026-11-24,Tue,Flat White,Coffee,7,5.00
+2026-11-24,Tue,Cappuccino,Coffee,16,5.50
+2026-11-24,Tue,Long Black,Coffee,7,4.50
+2026-11-24,Tue,Iced Latte,Coffee,5,6.50
+2026-11-24,Tue,Matcha Latte,Other Drinks,2,6.50
+2026-11-24,Tue,Chai Latte,Other Drinks,5,5.50
+2026-11-24,Tue,Banana Bread,Food,4,5.50
+2026-11-24,Tue,Muffin,Food,7,4.50
+2026-11-24,Tue,Croissant,Food,9,5.00
+2026-11-24,Tue,Ham and Cheese Toastie,Food,8,9.50
+2026-11-24,Tue,Avocado Toast,Food,6,16.00
+2026-11-24,Tue,Avocado Toast,Food,6,16.00
+2026-11-25,Wed,Latte,Coffee,38,5.50
+2026-11-25,Wed,Flat White,Coffee,14,5.00
+2026-11-25,Wed,Cappuccino,Coffee,26,5.50
+2026-11-25,Wed,Long Black,Coffee,13,4.50
+2026-11-25,Wed,Iced Latte,Coffee,6,6.50
+2026-11-25,Wed,Matcha Latte,Other Drinks,4,6.50
+2026-11-25,Wed,Chai Latte,Other Drinks,7,5.50
+2026-11-25,Wed,Chai Latte,Other Drinks,7,5.50
+2026-11-25,Wed,Hot Chocolate,Other Drinks,2,5.00
+2026-11-25,Wed,Banana Bread,Food,11,5.50
+2026-11-25,Wed,Muffin,Food,6,4.50
+2026-11-25,Wed,Croissant,Food,10,5.00
+2026-11-25,Wed,Ham and Cheese Toastie,Food,6,9.50
+2026-11-25,Wed,Avocado Toast,Food,7,16.00
+2026-11-25,Wed,Big Breakfast,Food,1,22.00
+2026-11-26,Thu,Latte,Coffee,37,5.50
+2026-11-26,Thu,Flat White,Coffee,38,5.00
+2026-11-26,Thu,Cappuccino,Coffee,16,5.50
+2026-11-26,Thu,Long Black,Coffee,,4.50
+2026-11-26,Thu,Iced Latte,Coffee,8,6.50
+2026-11-26,Thu,Matcha Latte,Other Drinks,1,6.50
+2026-11-26,Thu,Chai Latte,Other Drinks,7,5.50
+2026-11-26,Thu,Hot Chocolate,Other Drinks,4,5.00
+2026-11-26,Thu,Banana Bread,Food,9,5.50
+2026-11-26,Thu,Muffin,Food,11,4.50
+2026-11-26,Thu,Croissant,Food,12,5.00
+2026-11-26,Thu,Ham and Cheese Toastie,Food,7,9.50
+2026-11-26,Thu,Avocado Toast,Food,5,16.00
+2026-11-26,Thu,Big Breakfast,Food,400,22.00
+2026-11-27,Fri,Latte,Coffee,51,5.50
+2026-11-27,Fri,Flat White,Coffee,32,5.00
+2026-11-27,Fri,Cappuccino,Coffee,26,5.50
+2026-11-27,Fri,Long Black,Coffee,15,4.50
+2026-11-27,Fri,Iced Latte,Coffee,11,6.50
+2026-11-27,Fri,Matcha Latte,Other Drinks,2,6.50
+2026-11-27,Fri,Chai Latte,Other Drinks,9,5.50
+2026-11-27,Fri,Hot Chocolate,Other Drinks,4,5.00
+2026-11-27,Fri,Banana Bread,Food,15,5.50
+2026-11-27,Fri,Muffin,Food,11,4.50
+2026-11-27,Fri,Croissant,Food,12,5.00
+2026-11-27,Fri,Ham and Cheese Toastie,Food,7,9.50
+2026-11-27,Fri,Avocado Toast,Food,5,16.00
+2026-11-27,Fri,Big Breakfast,Food,3,22.00
+2026-11-28,Sat,Latte,Coffee,48,5.50
+2026-11-28,Sat,Flat White,Coffee,49,5.00
+2026-11-28,Sat,Cappuccino,Coffee,32,5.50
+2026-11-28,Sat,Long Black,Coffee,25,4.50
+2026-11-28,Sat,Iced Latte,Coffee,17,6.50
+2026-11-28,Sat,Matcha Latte,Other Drinks,3,6.50
+2026-11-28,Sat,Chai Latte,Other Drinks,8,5.50
+2026-11-28,Sat,Hot Chocolate,Other Drinks,5,5.00
+2026-11-28,Sat,Banana Bread,Food,17,5.50
+2026-11-28,Sat,Muffin,Food,10,4.50
+2026-11-28,Sat,Croissant,Food,15,5.00
+2026-11-28,Sat,Ham and Cheese Toastie,Food,12,9.50
+2026-11-28,Sat,Avocado Toast,Food,8,16.00
+2026-11-28,Sat,Big Breakfast,Food,4,22.00
+2026-11-29,Sun,Latte,Coffee,42,5.50
+2026-11-29,Sun,Flat White,Coffee,48,5.00
+2026-11-29,Sun,Cappuccino,Coffee,27,5.50
+2026-11-29,Sun,Long Black,Coffee,15,4.50
+2026-11-29,Sun,Iced Latte,Coffee,11,6.50
+2026-11-29,Sun,Matcha Latte,Other Drinks,3,6.50
+2026-11-29,Sun,Chai Latte,Other Drinks,8,5.50
+2026-11-29,Sun,Hot Chocolate,Other Drinks,5,5.00
+2026-11-29,Sun,Banana Bread,Food,17,5.50
+2026-11-29,Sun,Muffin,Food,13,4.50
+2026-11-29,Sun,Croissant,Food,17,5.00
+2026-11-29,Sun,Ham and Cheese Toastie,Food,9,9.50
+2026-11-29,Sun,Avocado Toast,Food,9,16.00
+2026-11-29,Sun,Big Breakfast,Food,3,22.00
